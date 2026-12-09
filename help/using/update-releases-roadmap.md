@@ -22,9 +22,9 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1325'
-ht-degree: 88%
+ht-degree: 100%
 ---
 # [!DNL Experience Manager] リリースロードマップ {#aem-releases-roadmap}
 
@@ -69,11 +69,11 @@ ht-degree: 88%
 |---|---|---|---|
 | メンテナンスリリース [29643](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | 自動更新 | 2026年12月7～9日（PT） | ターゲット |
 | 機能リリース 2026.12.0 | 機能アクティベーション | 2026年12月10日（PT） | ターゲット |
-| メンテナンスリリース | 自動更新 | 2027年1月11-13日（PT） | ターゲット |
-| メンテナンスリリース | 自動更新 | 2027年1月25日・27日 | ターゲット |
-| 機能リリース 2027.1.0 | 機能アクティベーション | 2027年1月28日 | ターゲット |
-| メンテナンスリリース | 自動更新 | 2027年2月8～10日 | ターゲット |
-| メンテナンスリリース | 自動更新 | 2027年2月22-24日（PT） | ターゲット |
+| メンテナンスリリース | 自動更新 | 2027年1月11〜13日（PT） | ターゲット |
+| メンテナンスリリース | 自動更新 | 2027年1月25〜27日（PT） | ターゲット |
+| 機能リリース 2027.1.0 | 機能アクティベーション | 2027年1月28日（PT） | ターゲット |
+| メンテナンスリリース | 自動更新 | 22027年2月8〜10日（PT） | ターゲット |
+| メンテナンスリリース | 自動更新 | 2027年2月22〜24日（PT） | ターゲット |
 | 機能リリース 2027.2.0 | 機能アクティベーション | 2027年2月25日（PT） | ターゲット |
 
 >[!CAUTION]
@@ -105,7 +105,7 @@ ht-degree: 88%
 
 >[!NOTE]
 >
-> Adobeでは、利用可能になった各AEM 6.5 LTS サービスパックを導入することをお勧めします。 最新の機能、機能強化、バグ修正を活用して、四半期ごとのアップデートを計画します。
+> アドビでは、AEM 6.5 LTS の各サービスパックが使用可能になった際に導入することをお勧めします。最新の機能、機能強化、バグ修正のメリットを活用して、四半期別のアップデートを計画してください。
 > 
 > セキュリティ修正は、最新のサービスパックでのみ使用できます。
 
@@ -121,7 +121,7 @@ ht-degree: 88%
 | [!DNL Experience Manager] 6.5 [サービスパック 23](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/release-notes/service-pack/6-5-23) | 6.5.23.0 | サービスパック | 2025年5月22日（PT） | アクティベート済み |
 | [!DNL Experience Manager] 6.5 [サービスパック 24](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/release-notes/service-pack/6-5-24) | 6.5.24.0 | サービスパック | 2025年11月26日（PT） | アクティベート済み |
 | [!DNL Experience Manager] 6.5 [サービスパック 25](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/release-notes/service-pack/6-5-25) | 6.5.25.0 | サービスパック | 2026年5月21日（PT） | アクティベート済み |
-| [!DNL Experience Manager] 6.5 [&#x200B; サービスパック 26](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/release-notes/release-notes) | 6.5.26.0 | サービスパック | 2026年11月12日（PT） | ターゲット |
+| [!DNL Experience Manager] 6.5 [サービスパック 26](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/release-notes/release-notes) | 6.5.26.0 | サービスパック | 2026年11月12日（PT） | ターゲット |
 
 >[!AVAILABILITY]
 >
@@ -136,7 +136,7 @@ ht-degree: 88%
 >
 > 6.5.26.0 は、AEM 6.5 でサポートされている最新のサービスパックリリースです。
 >
-> 各サービスパックは、リリースから2027年2月28日（PT）まで、最大18か月間サポートされます。 詳しくは、[製品とテクニカルサポート期間](https://helpx.adobe.com/jp/support/programs/eol-matrix.html#cq)を参照してください。 6.5の拡張サポートを2028年2月まで承認している場合、セキュリティ修正は最後にリリースされたサービスパック 26でのみ利用可能です。
+> 各サービスパックは、リリースから2027年2月28日（PT）まで、最大18か月間サポートされます。 詳しくは、[製品とテクニカルサポート期間](https://helpx.adobe.com/jp/support/programs/eol-matrix.html#cq)を参照してください。 6.5 の拡張サポートを 2028年2月まで承認している場合、セキュリティ修正は、最後にリリースされたサービスパック 26 でのみ使用可能です。
 
 >[!NOTE]
 >
