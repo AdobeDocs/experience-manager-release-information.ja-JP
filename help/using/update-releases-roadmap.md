@@ -21,10 +21,10 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: ht
-source-wordcount: '1325'
-ht-degree: 100%
+source-git-commit: 6818f065d98a8ff072cd44a72ed24da57745dc68
+workflow-type: tm+mt
+source-wordcount: '1342'
+ht-degree: 98%
 ---
 # [!DNL Experience Manager] リリースロードマップ {#aem-releases-roadmap}
 
@@ -61,14 +61,14 @@ ht-degree: 100%
 | メンテナンスリリース [29023](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | 自動更新 | 2026年10月26～28日（PT） | 更新済み |
 | 機能リリース [2026.10.0](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0) | 機能アクティベーション | 2026年10月29日（PT） | アクティベート済み |
 | メンテナンスリリース [29251](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | 自動更新 | 2026年11月9～11日（PT） | 更新済み |
-| 機能リリース [2026.11.0](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | 機能アクティベーション | 2026年11月19日（PT） | アクティベート済み |
+| 機能リリース [2026.11.0](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | 機能アクティベーション | 2026年11月19日（PT） | アクティベート済み |
+| メンテナンスリリース [29643](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | 自動更新 | 2026年12月7～9日（PT） | 更新済み |
+| 機能リリース [2026.12.0](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | 機能アクティベーション | 2026年12月10日（PT） | アクティベート済み |
 
 ### 今後の [!DNL Cloud Service] リリース {#upcoming}
 
 | リリース | イベント | スケジュール | ステータス |
 |---|---|---|---|
-| メンテナンスリリース [29643](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | 自動更新 | 2026年12月7～9日（PT） | ターゲット |
-| 機能リリース 2026.12.0 | 機能アクティベーション | 2026年12月10日（PT） | ターゲット |
 | メンテナンスリリース | 自動更新 | 2027年1月11〜13日（PT） | ターゲット |
 | メンテナンスリリース | 自動更新 | 2027年1月25〜27日（PT） | ターゲット |
 | 機能リリース 2027.1.0 | 機能アクティベーション | 2027年1月28日（PT） | ターゲット |
@@ -105,7 +105,7 @@ ht-degree: 100%
 
 >[!NOTE]
 >
-> アドビでは、AEM 6.5 LTS の各サービスパックが使用可能になった際に導入することをお勧めします。最新の機能、機能強化、バグ修正のメリットを活用して、四半期別のアップデートを計画してください。
+> アドビでは、AEM 6.5 LTS の各サービスパックが使用可能になった際に導入することをお勧めします。 最新の機能、機能強化、バグ修正のメリットを活用して、四半期別のアップデートを計画してください。
 > 
 > セキュリティ修正は、最新のサービスパックでのみ使用できます。
 
