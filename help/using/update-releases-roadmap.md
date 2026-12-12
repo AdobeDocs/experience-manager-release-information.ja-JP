@@ -61,7 +61,7 @@ ht-degree: 98%
 | メンテナンスリリース [29023](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | 自動更新 | 2026年10月26～28日（PT） | 更新済み |
 | 機能リリース [2026.10.0](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0) | 機能アクティベーション | 2026年10月29日（PT） | アクティベート済み |
 | メンテナンスリリース [29251](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | 自動更新 | 2026年11月9～11日（PT） | 更新済み |
-| 機能リリース [2026.11.0](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | 機能アクティベーション | 2026年11月19日（PT） | アクティベート済み |
+| 機能リリース [2026.11.0](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | 機能アクティベーション | 2026年11月19日（PT） | アクティベート済み |
 | メンテナンスリリース [29643](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | 自動更新 | 2026年12月7～9日（PT） | 更新済み |
 | 機能リリース [2026.12.0](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | 機能アクティベーション | 2026年12月10日（PT） | アクティベート済み |
 
