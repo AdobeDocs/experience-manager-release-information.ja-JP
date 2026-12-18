@@ -22,9 +22,9 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: 6818f065d98a8ff072cd44a72ed24da57745dc68
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1342'
-ht-degree: 98%
+ht-degree: 100%
 ---
 # [!DNL Experience Manager] リリースロードマップ {#aem-releases-roadmap}
 
